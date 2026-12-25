@@ -742,3 +742,9 @@ body {
   object-fit: contain;
   display: block;
 }
+.brand-mark img {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+  display: block;
+}
