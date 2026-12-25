@@ -519,3 +519,152 @@ body {
     padding-top: 32px !important;
   }
 }
+
+/* =========================================
+   ALGYO_ZA — PREMIUM HEADER & NAVIGATION
+   ========================================= */
+
+/* Logo brand */
+.site-header .brand-copy strong {
+  font-size: 28px !important;
+  letter-spacing: -1.2px;
+}
+
+.site-header .brand-copy small {
+  font-size: 10px !important;
+  letter-spacing: 1.5px;
+}
+
+.site-header .brand-mark {
+  font-size: 43px;
+}
+
+/* Navigasi desktop */
+.site-header .main-nav {
+  gap: 7px !important;
+}
+
+.site-header .main-nav a {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 13px !important;
+  border-radius: 11px;
+  background: #F1F8EF;
+  color: #315B40 !important;
+  font-size: 15px !important;
+  font-weight: 700 !important;
+  white-space: nowrap;
+  overflow: hidden;
+  transition:
+    color .3s ease,
+    background .3s ease,
+    transform .3s ease;
+}
+
+/* Garis hijau muda dari kiri ke kanan */
+.site-header .main-nav a::after {
+  content: "";
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 5px;
+  height: 3px;
+  border-radius: 10px;
+  background: #A6D94D;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform .35s ease;
+}
+
+/* Efek hover */
+.site-header .main-nav a:hover {
+  color: #0B4B2D !important;
+  background: #E5F3DF;
+  transform: translateY(-2px);
+}
+
+.site-header .main-nav a:hover::after {
+  transform: scaleX(1);
+}
+
+/* Menu aktif */
+.site-header .main-nav a.active {
+  color: #0B4B2D !important;
+  background: #E5F3DF;
+}
+
+.site-header .main-nav a.active::after {
+  transform: scaleX(1);
+}
+
+/* Tombol Request Quotation */
+.site-header .header-cta {
+  font-size: 14px !important;
+  padding: 14px 20px;
+  min-height: 46px;
+  transition: all .3s ease;
+}
+
+.site-header .header-cta:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(22,131,74,.25);
+}
+
+/* Tablet */
+@media (max-width: 1050px) and (min-width: 761px) {
+  .site-header .main-nav {
+    gap: 4px !important;
+  }
+
+  .site-header .main-nav a {
+    padding: 10px 8px !important;
+    font-size: 13px !important;
+  }
+
+  .site-header .brand-copy strong {
+    font-size: 24px !important;
+  }
+}
+
+/* Mobile */
+@media (max-width: 760px) {
+  .site-header .brand-copy strong {
+    font-size: 25px !important;
+  }
+
+  .site-header .brand-copy small {
+    font-size: 9px !important;
+  }
+
+  .site-header .main-nav {
+    padding: 15px 20px 20px !important;
+    gap: 7px !important;
+  }
+
+  .site-header .main-nav a {
+    display: flex;
+    justify-content: flex-start;
+    width: 100%;
+    padding: 13px 15px !important;
+    border-radius: 10px;
+    border-bottom: none !important;
+    font-size: 15px !important;
+  }
+
+  .site-header .main-nav a::after {
+    left: 15px;
+    right: auto;
+    width: 55px;
+    bottom: 4px;
+  }
+}
+
+/* Hormati pengaturan reduce motion */
+@media (prefers-reduced-motion: reduce) {
+  .site-header .main-nav a,
+  .site-header .main-nav a::after {
+    transition: none !important;
+  }
+}
