@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -232,15 +231,39 @@
         </div>
       </div>
 
-      <div class="order-search">
-        <span>⌕</span>
-        <input type="search" id="order-product-search"
-               placeholder="Cari sayuran atau bumbu...">
-      </div>
+      
+<!-- EXPANDABLE PRODUCT SELECTOR -->
+<div class="order-picker">
 
-      <div class="order-product-list" id="order-product-list">
-        <!-- Produk diisi otomatis dari script.js -->
-      </div>
+  <button type="button" class="order-picker-toggle" id="order-picker-toggle" aria-expanded="false">
+    <span class="order-picker-toggle-icon">＋</span>
+    <span class="order-picker-toggle-copy">
+      <strong>Pilih Produk</strong>
+      <small>Klik untuk melihat daftar produk</small>
+    </span>
+    <span class="order-picker-count" id="order-picker-count">0 dipilih</span>
+    <span class="order-picker-arrow">⌄</span>
+  </button>
+
+  <div class="order-picker-panel" id="order-picker-panel" hidden>
+
+    <div class="order-search">
+      <span>⌕</span>
+      <input type="search" id="order-product-search" placeholder="Cari sayuran atau bumbu...">
+    </div>
+
+    <div class="order-product-list" id="order-product-list">
+      <!-- Produk diisi otomatis dari script.js -->
+    </div>
+
+    <div class="order-picker-footer">
+      <span>Pilih satu atau beberapa produk</span>
+      <button type="button" id="order-picker-done">Selesai</button>
+    </div>
+
+  </div>
+</div>
+<!-- END EXPANDABLE PRODUCT SELECTOR -->
 
       <div class="order-empty" id="order-empty">
         Belum ada produk yang dipilih. Silakan pilih produk di atas.
