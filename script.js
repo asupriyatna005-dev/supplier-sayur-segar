@@ -299,11 +299,62 @@ function renderOrderSummary() {
   });
 }
 
+
 function setupOrderForm() {
   const search = document.getElementById("order-product-search");
   const submit = document.getElementById("submit-order");
 
+  const toggle = document.getElementById("order-picker-toggle");
+  const panel = document.getElementById("order-picker-panel");
+  const done = document.getElementById("order-picker-done");
+
   if (!search || !submit) return;
+
+  // Buka dan tutup daftar produk
+  if (toggle && panel) {
+    toggle.addEventListener("click", () => {
+      const isOpen = !panel.hidden;
+
+      panel.hidden = isOpen;
+      toggle.setAttribute("aria-expanded", String(!isOpen));
+      toggle.classList.toggle("is-open", !isOpen);
+
+      if (!isOpen) {
+        search.focus();
+      }
+    });
+  }
+
+  // Tombol selesai menutup daftar produk
+  if (done && panel && toggle) {
+    done.addEventListener("click", () => {
+      panel.hidden = true;
+      toggle.setAttribute("aria-expanded", "false");
+      toggle.classList.remove("is-open");
+    });
+  }
+
+  // Tutup dropdown jika klik di luar area pemilih
+  document.addEventListener("click", (event) => {
+    const picker = document.querySelector(".order-picker");
+
+    if (picker && !picker.contains(event.target) && panel && toggle) {
+      panel.hidden = true;
+      toggle.setAttribute("aria-expanded", "false");
+      toggle.classList.remove("is-open");
+    }
+  });
+
+  renderOrderProducts();
+  renderOrderSummary();
+
+  search.addEventListener("input", () => {
+    renderOrderProducts(search.value.trim());
+  });
+
+  // BAGIAN KODE SUBMIT LAMA TETAP DIPERTAHANKAN
+  // Jangan hapus kode submit WhatsApp yang sudah ada.
+
 
   renderOrderProducts();
   renderOrderSummary();
