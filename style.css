@@ -227,3 +227,283 @@ button, input { font: inherit; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+/* =====================================
+   ALGYO_ZA — FONT SIZE IMPROVEMENT
+   ===================================== */
+
+/* Teks umum */
+body {
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* Announcement */
+.announcement {
+  font-size: 13px;
+}
+
+/* Navigasi */
+.main-nav a,
+.footer-nav a {
+  font-size: 14px;
+}
+
+.header-cta {
+  font-size: 13px;
+}
+
+/* Label section */
+.eyebrow,
+.section-kicker {
+  font-size: 12px;
+}
+
+/* Hero */
+.hero-description {
+  font-size: 17px;
+}
+
+.hero-proof {
+  font-size: 13px;
+}
+
+/* Tombol */
+.button {
+  font-size: 14px;
+}
+
+/* Judul dan deskripsi section */
+.heading-side p,
+.centered-heading > p {
+  font-size: 15px;
+}
+
+.text-link {
+  font-size: 14px;
+}
+
+/* Katalog berjalan */
+.product-card h3 {
+  font-size: 15px;
+}
+
+.product-card p {
+  font-size: 13px;
+}
+
+.scroll-hint {
+  font-size: 13px;
+}
+
+.catalog-note,
+.catalog-disclaimer {
+  font-size: 13px;
+}
+
+/* Search dan filter */
+.search-box input {
+  font-size: 14px;
+}
+
+.filter-button {
+  font-size: 13px;
+}
+
+/* Katalog utama */
+.grid-product-info small {
+  font-size: 11px;
+}
+
+.grid-product-info h3 {
+  font-size: 16px;
+}
+
+.grid-product-info a {
+  font-size: 13px;
+}
+
+/* Keunggulan */
+.benefit-card h3 {
+  font-size: 17px;
+}
+
+.benefit-card p {
+  font-size: 14px;
+}
+
+/* Tentang dan pengiriman */
+.about-copy p,
+.delivery-card p {
+  font-size: 15px;
+}
+
+.delivery-card li {
+  font-size: 14px;
+}
+
+.delivery-card small {
+  font-size: 12px;
+}
+
+/* Proses pemesanan */
+.process-grid h3 {
+  font-size: 17px;
+}
+
+.process-grid p {
+  font-size: 14px;
+}
+
+/* Contact */
+.contact-banner p {
+  font-size: 15px;
+}
+
+/* Footer */
+.footer-main > p {
+  font-size: 13px;
+}
+
+.footer-nav a {
+  font-size: 13px;
+}
+
+.footer-bottom {
+  font-size: 12px;
+}
+
+/* Mobile */
+@media (max-width: 760px) {
+  .announcement {
+    font-size: 11px;
+  }
+
+  .hero-description {
+    font-size: 16px;
+  }
+
+  .hero-proof {
+    font-size: 12px;
+  }
+
+  .section-heading h2 {
+    font-size: 30px;
+  }
+
+  .product-card h3 {
+    font-size: 14px;
+  }
+
+  .product-card p {
+    font-size: 12px;
+  }
+
+  .benefit-card h3 {
+    font-size: 15px;
+  }
+
+  .benefit-card p {
+    font-size: 13px;
+  }
+
+  .grid-product-info h3 {
+    font-size: 14px;
+  }
+
+  .about-copy p,
+  .delivery-card p {
+    font-size: 14px;
+  }
+
+  .process-grid p {
+    font-size: 14px;
+  }
+}
+
+/* =====================================
+   ALGYO_ZA — SHOWCASE SIZE IMPROVEMENT
+   ===================================== */
+
+/* Showcase utama / Hero */
+.hero-visual {
+  height: 460px;
+}
+
+/* Kartu produk berjalan */
+.product-card {
+  width: 220px;
+  flex-basis: 220px;
+  padding: 12px 12px 16px;
+  border-radius: 20px;
+}
+
+.product-card img {
+  height: 165px;
+  border-radius: 14px;
+}
+
+.product-card h3 {
+  margin-top: 14px;
+  font-size: 16px;
+}
+
+/* Jarak antar kartu */
+.marquee-track {
+  gap: 20px;
+}
+
+/* Katalog seluruh produk */
+.product-grid {
+  gap: 22px;
+}
+
+.grid-product {
+  border-radius: 20px;
+}
+
+.grid-product img {
+  aspect-ratio: 1.2;
+}
+
+.grid-product-info {
+  padding: 17px;
+}
+
+/* Foto tentang kami */
+.about-photo {
+  height: 340px;
+}
+
+/* Tampilan mobile */
+@media (max-width: 760px) {
+  .hero-visual {
+    height: 320px;
+  }
+
+  .product-card {
+    width: 180px;
+    flex-basis: 180px;
+    padding: 10px;
+  }
+
+  .product-card img {
+    height: 135px;
+  }
+
+  .product-grid {
+    gap: 14px;
+  }
+
+  .grid-product img {
+    aspect-ratio: 1.1;
+  }
+
+  .grid-product-info {
+    padding: 12px;
+  }
+
+  .about-photo {
+    height: 280px;
+  }
+}
