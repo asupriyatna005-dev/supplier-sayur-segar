@@ -11,7 +11,7 @@ const products = [
     image: "https://images.unsplash.com/photo-1508747703725-719777637510?auto=format&fit=crop&w=700&q=82"
   },
   {
-    name: "Bawang Putih Kupas",f
+    name: "Bawang Putih Kupas",
     category: "siap-olah",
     categoryLabel: "Bumbu siap olah",
     image: "https://images.unsplash.com/photo-1540148426945-6cf22a6b2383?auto=format&fit=crop&w=700&q=82"
