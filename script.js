@@ -358,15 +358,6 @@ function setupOrderForm() {
 
   // BAGIAN KODE SUBMIT LAMA TETAP DIPERTAHANKAN
   // Jangan hapus kode submit WhatsApp yang sudah ada.
-
-
-  renderOrderProducts();
-  renderOrderSummary();
-
-  search.addEventListener("input", () => {
-    renderOrderProducts(search.value.trim());
-  });
-
   submit.addEventListener("click", () => {
     if (!selectedOrderProducts.size) {
       alert("Silakan pilih minimal satu produk terlebih dahulu.");
