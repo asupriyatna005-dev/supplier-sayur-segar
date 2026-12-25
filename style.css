@@ -668,3 +668,40 @@ body {
     transition: none !important;
   }
 }
+
+/* ALGYO_ZA — Fresh Section Side Lines */
+.catalog-section {
+  position: relative;
+  overflow: hidden;
+}
+
+.catalog-section::before,
+.catalog-section::after {
+  content: "";
+  position: absolute;
+  top: 55px;
+  bottom: 55px;
+  width: 4px;
+  border-radius: 10px;
+  pointer-events: none;
+}
+
+.catalog-section::before {
+  left: 0;
+  background: #16834A;
+}
+
+.catalog-section::after {
+  right: 0;
+  background: #A6D94D;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .catalog-section::before,
+  .catalog-section::after {
+    width: 3px;
+    top: 35px;
+    bottom: 35px;
+  }
+}
