@@ -208,9 +208,96 @@
     </section>
 
 
+<!-- FORM PEMESANAN ALGYO_ZA -->
+<section class="order-section section-wrap" id="order-form">
+  <div class="order-container">
+
+    <div class="order-heading">
+      <span class="section-kicker">ALGYO_ZA ORDER SERVICE</span>
+      <h2>Lengkapi kebutuhan<br><span>dapur bisnis Anda.</span></h2>
+      <p>Pilih produk, tentukan jumlah kebutuhan, lalu kirim permintaan Anda kepada tim ALGYO_ZA.</p>
+    </div>
+
+    <div class="order-panel">
+
+      <div class="order-panel-header">
+        <div>
+          <span class="order-step">01 / PILIH PRODUK</span>
+          <h3>Produk yang Anda butuhkan</h3>
+          <p>Pilih satu atau beberapa produk sekaligus.</p>
+        </div>
+        <div class="order-product-count">
+          <strong id="selected-count">0</strong>
+          <span>Produk dipilih</span>
+        </div>
+      </div>
+
+      <div class="order-search">
+        <span>⌕</span>
+        <input type="search" id="order-product-search"
+               placeholder="Cari sayuran atau bumbu...">
+      </div>
+
+      <div class="order-product-list" id="order-product-list">
+        <!-- Produk diisi otomatis dari script.js -->
+      </div>
+
+      <div class="order-empty" id="order-empty">
+        Belum ada produk yang dipilih. Silakan pilih produk di atas.
+      </div>
+
+      <div class="order-summary" id="order-summary">
+        <div class="order-summary-heading">
+          <span class="order-step">02 / RINGKASAN</span>
+          <h3>Ringkasan kebutuhan Anda</h3>
+        </div>
+        <div id="order-summary-list"></div>
+        <div class="order-total">
+          <span>Total jenis produk</span>
+          <strong id="order-total-count">0 produk</strong>
+        </div>
+      </div>
+
+      <div class="order-type">
+        <span class="order-step">03 / JENIS PERMINTAAN</span>
+        <h3>Apa yang ingin Anda lakukan?</h3>
+
+        <label class="order-type-option">
+          <input type="radio" name="order-type" value="price" checked>
+          <span class="order-type-icon">Rp</span>
+          <span class="order-type-copy">
+            <strong>Tanyakan Harga per Kuantitas</strong>
+            <small>Minta penawaran harga berdasarkan jumlah produk.</small>
+          </span>
+          <span class="order-radio"></span>
+        </label>
+
+        <label class="order-type-option">
+          <input type="radio" name="order-type" value="order">
+          <span class="order-type-icon">🛒</span>
+          <span class="order-type-copy">
+            <strong>Order Sekarang</strong>
+            <small>Ajukan pemesanan dan konfirmasi ketersediaan produk.</small>
+          </span>
+          <span class="order-radio"></span>
+        </label>
+      </div>
+
+      <div class="order-submit-area">
+        <button type="button" class="order-submit-button" id="submit-order">
+          <span>Kirim Permintaan via WhatsApp</span>
+          <span>↗</span>
+        </button>
+        <p>Harga dan ketersediaan produk akan dikonfirmasi oleh tim ALGYO_ZA.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
 <section class="benefits-section" id="advantages">
   <div class="section-wrap">
-
+    
     <div class="section-heading centered-heading">
       <span class="section-kicker">WHY CHOOSE ALGYO_ZA?</span>
       <h2>Lebih dari sekadar supplier sayuran.</h2>
