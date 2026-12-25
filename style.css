@@ -507,3 +507,15 @@ body {
     height: 280px;
   }
 }
+
+/* Memperpendek jarak antara Hero dan Katalog */
+.catalog-section {
+  padding-top: 38px !important;
+}
+
+/* Tampilan mobile */
+@media (max-width: 760px) {
+  .catalog-section {
+    padding-top: 32px !important;
+  }
+}
