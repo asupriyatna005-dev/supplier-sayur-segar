@@ -1769,3 +1769,16 @@ section + section::before {
   outline-offset: 3px;
 }
 
+/* Tombol Tanyakan Produk - Mobile */
+@media (max-width: 600px) {
+  .grid-product .product-inquiry {
+    width: 100%;
+    padding: 10px 8px;
+    font-size: 11px;
+    white-space: nowrap;
+    line-height: 1;
+    gap: 5px;
+    border-radius: 9px;
+  }
+}
+
