@@ -1709,3 +1709,63 @@ section + section::before {
   }
 }
 
+/* =====================================
+   ALGYO_ZA - PRODUCT INQUIRY BUTTON
+===================================== */
+
+.grid-product .product-inquiry {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  width: 100%;
+  padding: 13px 18px;
+  margin-top: 14px;
+
+  background: linear-gradient(135deg, #16834A, #0B6B3B);
+  color: #FFFFFF !important;
+
+  border: 1px solid #16834A;
+  border-radius: 12px;
+
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  text-decoration: none !important;
+
+  box-shadow: 0 4px 12px rgba(22, 131, 74, 0.13);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    background 0.3s ease,
+    border-color 0.3s ease;
+}
+
+/* Hover animation */
+.grid-product .product-inquiry:hover {
+  background: linear-gradient(135deg, #0B4B2D, #16834A);
+  color: #FFFFFF !important;
+
+  border-color: #0B4B2D;
+
+  transform: translateY(-4px);
+
+  box-shadow: 0 10px 22px rgba(11, 75, 45, 0.23);
+}
+
+/* Active animation */
+.grid-product .product-inquiry:active {
+  transform: translateY(-1px) scale(0.98);
+  box-shadow: 0 3px 8px rgba(11, 75, 45, 0.16);
+}
+
+/* Keyboard focus */
+.grid-product .product-inquiry:focus-visible {
+  outline: 3px solid #A6D94D;
+  outline-offset: 3px;
+}
+
