@@ -70,7 +70,7 @@ button, input { font: inherit; }
 .section-heading { display: flex; justify-content: space-between; align-items: end; gap: 30px; margin-bottom: 34px; }
 .section-heading h2 { margin: 11px 0 0; color: var(--green-deep); font: 800 clamp(29px, 3.2vw, 42px)/1.13 "Manrope", sans-serif; letter-spacing: -.055em; }
 .heading-side { max-width: 340px; }
-.heading-side p, .centered-heading > p { margin: 0 0 12px; color: var(--muted); font-size: 12px; line-height: 1.8; }
+.heading-side p, .centered-heading > p { margin: 0 0 12px; color: #526B55; font-size: 15px; line-height: 1.8; }
 .text-link { display: inline-flex; align-items: center; gap: 12px; color: var(--green); font-size: 12px; font-weight: 800; }
 .text-link span { font-size: 16px; transition: transform .2s; }
 .text-link:hover span { transform: translate(3px,-3px); }
