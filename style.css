@@ -1487,3 +1487,46 @@ section + section::before {
   }
 }
 
+/* =====================================
+   ALGYO_ZA - BUTTON TANYAKAN PRODUK
+===================================== */
+
+.product-card .product-ask,
+.product-card .whatsapp-link {
+  background: linear-gradient(135deg, #16834A, #0B6B3B);
+  color: #FFFFFF;
+  border: 1px solid #16834A;
+  border-radius: 12px;
+  padding: 12px 18px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(22, 131, 74, 0.16);
+  transition: 
+    background 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.product-card .product-ask:hover,
+.product-card .whatsapp-link:hover {
+  background: linear-gradient(135deg, #0B4B2D, #16834A);
+  border-color: #0B4B2D;
+  color: #FFFFFF;
+  transform: translateY(-3px);
+  box-shadow: 0 9px 20px rgba(11, 75, 45, 0.25);
+}
+
+.product-card .product-ask:active,
+.product-card .whatsapp-link:active {
+  transform: translateY(-1px) scale(0.98);
+  box-shadow: 0 3px 8px rgba(11, 75, 45, 0.18);
+}
+
