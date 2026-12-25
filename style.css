@@ -736,3 +736,9 @@ body {
     background-position: -100% 0;
   }
 }
+.brand-mark img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
