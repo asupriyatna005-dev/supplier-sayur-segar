@@ -689,4 +689,23 @@ body {
   );
   border-image-slice: 1;
 }
+.eyebrow {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 9px;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: #16834A;
+  line-height: 1.4;
+}
 
+.eyebrow::after {
+  content: "";
+  display: block;
+  width: 58px;
+  height: 4px;
+  border-radius: 10px;
+  background: #16834A;
+}
