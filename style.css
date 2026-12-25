@@ -1016,3 +1016,51 @@ body {
   }
 }
 
+/* =========================================
+   ALGYO_ZA - FRESH GREEN & LIME SECTION DIVIDER
+========================================= */
+
+section {
+  position: relative;
+}
+
+/* Garis pemisah dua warna */
+section + section {
+  border-top: none;
+}
+
+section + section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(
+    90deg,
+    #16834A 0%,
+    #16834A 48%,
+    #A6D94D 52%,
+    #A6D94D 100%
+  );
+  z-index: 2;
+}
+
+/* FAQ tetap menggunakan background putih */
+.faq-section {
+  background: #FFFFFF;
+  border-top: none;
+  border-bottom: none;
+}
+
+/* Hindari garis ganda dari aturan sebelumnya */
+.faq-section::before {
+  background: linear-gradient(
+    90deg,
+    #16834A 0%,
+    #16834A 48%,
+    #A6D94D 52%,
+    #A6D94D 100%
+  );
+}
+
