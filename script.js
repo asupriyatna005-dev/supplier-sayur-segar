@@ -174,12 +174,196 @@ function setupMobileMenu() {
   });
 }
 
+// =========================================
+// ALGYO_ZA - FORM PEMESANAN
+// Menggunakan data produk dari katalog utama
+// =========================================
+
+const selectedOrderProducts = new Map();
+
+function renderOrderProducts(keyword = "") {
+  const container = document.getElementById("order-product-list");
+  if (!container) return;
+
+  container.replaceChildren();
+
+  const filteredProducts = products.filter(product =>
+    product.name.toLowerCase().includes(keyword.toLowerCase()) ||
+    product.categoryLabel.toLowerCase().includes(keyword.toLowerCase())
+  );
+
+  filteredProducts.forEach((product, index) => {
+    const selected = selectedOrderProducts.has(product.name);
+
+    const label = document.createElement("label");
+    label.className = `order-product-option${selected ? " is-selected" : ""}`;
+
+    const checkbox = document.createElement("input");
+    checkbox.type = "checkbox";
+    checkbox.checked = selected;
+    checkbox.setAttribute("aria-label", `Pilih ${product.name}`);
+
+    const img = document.createElement("img");
+    img.src = product.image;
+    img.alt = product.name;
+    img.loading = "lazy";
+
+    const info = document.createElement("span");
+    info.className = "order-product-info";
+
+    const name = document.createElement("strong");
+    name.textContent = product.name;
+
+    const category = document.createElement("small");
+    category.textContent = product.categoryLabel;
+
+    info.append(name, category);
+    label.append(img, info, checkbox);
+
+    checkbox.addEventListener("change", () => {
+      if (checkbox.checked) {
+        selectedOrderProducts.set(product.name, {
+          product,
+          quantity: "1",
+          unit: "Kg"
+        });
+      } else {
+        selectedOrderProducts.delete(product.name);
+      }
+
+      renderOrderProducts(
+        document.getElementById("order-product-search")?.value || ""
+      );
+      renderOrderSummary();
+    });
+
+    container.appendChild(label);
+  });
+
+  const count = document.getElementById("selected-count");
+  if (count) count.textContent = selectedOrderProducts.size;
+}
+
+function renderOrderSummary() {
+  const summary = document.getElementById("order-summary");
+  const list = document.getElementById("order-summary-list");
+  const empty = document.getElementById("order-empty");
+  const total = document.getElementById("order-total-count");
+
+  if (!summary || !list || !empty || !total) return;
+
+  list.replaceChildren();
+
+  const entries = [...selectedOrderProducts.entries()];
+
+  summary.style.display = entries.length ? "block" : "none";
+  empty.style.display = entries.length ? "none" : "block";
+  total.textContent = `${entries.length} produk`;
+
+  entries.forEach(([name, item]) => {
+    const row = document.createElement("div");
+    row.className = "order-summary-row";
+
+    const productName = document.createElement("strong");
+    productName.textContent = name;
+
+    const quantity = document.createElement("input");
+    quantity.type = "number";
+    quantity.min = "0.01";
+    quantity.step = "any";
+    quantity.value = item.quantity;
+    quantity.setAttribute("aria-label", `Kuantitas ${name}`);
+
+    quantity.addEventListener("input", () => {
+      item.quantity = quantity.value;
+    });
+
+    const unit = document.createElement("select");
+    unit.setAttribute("aria-label", `Satuan ${name}`);
+
+    ["Kg", "Gram", "Ikat", "Pcs", "Pack"].forEach(unitName => {
+      const option = document.createElement("option");
+      option.value = unitName;
+      option.textContent = unitName;
+      unit.appendChild(option);
+    });
+
+    unit.value = item.unit;
+
+    unit.addEventListener("change", () => {
+      item.unit = unit.value;
+    });
+
+    row.append(productName, quantity, unit);
+    list.appendChild(row);
+  });
+}
+
+function setupOrderForm() {
+  const search = document.getElementById("order-product-search");
+  const submit = document.getElementById("submit-order");
+
+  if (!search || !submit) return;
+
+  renderOrderProducts();
+  renderOrderSummary();
+
+  search.addEventListener("input", () => {
+    renderOrderProducts(search.value.trim());
+  });
+
+  submit.addEventListener("click", () => {
+    if (!selectedOrderProducts.size) {
+      alert("Silakan pilih minimal satu produk terlebih dahulu.");
+      return;
+    }
+
+    const entries = [...selectedOrderProducts.entries()];
+
+    for (const [name, item] of entries) {
+      const quantity = Number(item.quantity);
+
+      if (!Number.isFinite(quantity) || quantity <= 0) {
+        alert(`Masukkan kuantitas yang valid untuk ${name}.`);
+        return;
+      }
+    }
+
+    const orderType = document.querySelector(
+      'input[name="order-type"]:checked'
+    )?.value;
+
+    const isPriceInquiry = orderType === "price";
+
+    let message = isPriceInquiry
+      ? "Halo ALGYO_ZA, saya ingin menanyakan harga produk berdasarkan kuantitas berikut:\n\n"
+      : "Halo ALGYO_ZA, saya ingin mengajukan order produk berikut:\n\n";
+
+    entries.forEach(([name, item], index) => {
+      message += `${index + 1}. ${name} - ${item.quantity} ${item.unit}\n`;
+    });
+
+    message += isPriceInquiry
+      ? "\nMohon informasi harga dan ketersediaan produknya. Terima kasih."
+      : "\nMohon konfirmasi ketersediaan produk dan proses pemesanannya. Terima kasih.";
+
+    if (WHATSAPP_NUMBER.includes("X")) {
+      alert("Nomor WhatsApp bisnis belum diatur di script.js.");
+      return;
+    }
+
+    window.open(whatsappUrl(message), "_blank", "noopener");
+  });
+}
+
+
 document.addEventListener("DOMContentLoaded", () => {
   renderMarquee("marquee-one");
   renderMarquee("marquee-two", true);
   setupCatalogFilters();
   setupWhatsAppLinks();
   setupMobileMenu();
+  setupOrderForm();
 
   const year = document.getElementById("year");
   if (year) year.textContent = new Date().getFullYear();
