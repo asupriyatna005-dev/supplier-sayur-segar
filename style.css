@@ -709,3 +709,30 @@ body {
   border-radius: 10px;
   background: #16834A;
 }
+/* Animated Fresh Green Line — Header */
+.site-header::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(
+    90deg,
+    #16834A 0%,
+    #40B85A 35%,
+    #A6D94D 65%,
+    #16834A 100%
+  );
+  background-size: 200% 100%;
+  animation: freshHeaderLine 3s linear infinite;
+}
+
+@keyframes freshHeaderLine {
+  from {
+    background-position: 100% 0;
+  }
+  to {
+    background-position: -100% 0;
+  }
+}
