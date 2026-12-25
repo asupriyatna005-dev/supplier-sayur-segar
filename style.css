@@ -669,39 +669,24 @@ body {
   }
 }
 
-/* ALGYO_ZA — Fresh Section Side Lines */
+/* ALGYO_ZA — Horizontal Section Divider */
+
 .catalog-section {
   position: relative;
-  overflow: hidden;
+  border-top: 3px solid transparent;
+  border-image: linear-gradient(
+    90deg,
+    #16834A,
+    #40B85A,
+    #A6D94D
+  ) 1;
+  border-bottom: 3px solid transparent;
+  border-image-source: linear-gradient(
+    90deg,
+    #A6D94D,
+    #40B85A,
+    #16834A
+  );
+  border-image-slice: 1;
 }
 
-.catalog-section::before,
-.catalog-section::after {
-  content: "";
-  position: absolute;
-  top: 55px;
-  bottom: 55px;
-  width: 4px;
-  border-radius: 10px;
-  pointer-events: none;
-}
-
-.catalog-section::before {
-  left: 0;
-  background: #16834A;
-}
-
-.catalog-section::after {
-  right: 0;
-  background: #A6D94D;
-}
-
-/* Mobile */
-@media (max-width: 768px) {
-  .catalog-section::before,
-  .catalog-section::after {
-    width: 3px;
-    top: 35px;
-    bottom: 35px;
-  }
-}
