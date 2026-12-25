@@ -1530,3 +1530,182 @@ section + section::before {
   box-shadow: 0 3px 8px rgba(11, 75, 45, 0.18);
 }
 
+/* =====================================
+   ALGYO_ZA - PREMIUM PRODUCT DROPDOWN
+===================================== */
+
+.order-picker {
+  position: relative;
+  width: 100%;
+  margin: 18px 0;
+}
+
+.order-picker-toggle {
+  width: 100%;
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 15px 20px;
+  background: #FFFFFF;
+  border: 1px solid #DCEBDD;
+  border-radius: 16px;
+  cursor: pointer;
+  text-align: left;
+  font-family: 'DM Sans', sans-serif;
+  transition: all 0.25s ease;
+  box-shadow: 0 3px 12px rgba(11, 75, 45, 0.04);
+}
+
+.order-picker-toggle:hover,
+.order-picker-toggle.is-open {
+  border-color: #16834A;
+  background: #FBFEFB;
+  box-shadow: 0 7px 20px rgba(22, 131, 74, 0.10);
+}
+
+.order-picker-toggle-icon {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: #EAF5E9;
+  color: #16834A;
+  font-size: 24px;
+  transition: all 0.25s ease;
+}
+
+.order-picker-toggle.is-open .order-picker-toggle-icon {
+  background: #16834A;
+  color: #FFFFFF;
+  transform: rotate(45deg);
+}
+
+.order-picker-toggle-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+}
+
+.order-picker-toggle-copy strong {
+  color: #0B4B2D;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.order-picker-toggle-copy small {
+  color: #849589;
+  font-size: 12px;
+}
+
+.order-picker-count {
+  color: #16834A;
+  background: #EAF5E9;
+  padding: 7px 11px;
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.order-picker-arrow {
+  color: #16834A;
+  font-size: 22px;
+  transition: transform 0.25s ease;
+}
+
+.order-picker-toggle.is-open .order-picker-arrow {
+  transform: rotate(180deg);
+}
+
+.order-picker-panel {
+  margin-top: 10px;
+  padding: 16px;
+  background: #FFFFFF;
+  border: 1px solid #E0EDE0;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(11, 75, 45, 0.09);
+  animation: orderPickerOpen 0.25s ease;
+}
+
+.order-picker-panel[hidden] {
+  display: none !important;
+}
+
+@keyframes orderPickerOpen {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.order-picker-panel .order-search {
+  margin-bottom: 12px;
+}
+
+.order-picker-panel .order-product-list {
+  max-height: 320px;
+  overflow-y: auto;
+}
+
+.order-picker-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding-top: 14px;
+  margin-top: 12px;
+  border-top: 1px solid #EAF1E9;
+}
+
+.order-picker-footer span {
+  color: #849589;
+  font-size: 12px;
+}
+
+.order-picker-footer button {
+  border: none;
+  border-radius: 10px;
+  padding: 10px 20px;
+  background: #16834A;
+  color: #FFFFFF;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 700;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.order-picker-footer button:hover {
+  background: #0B4B2D;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px rgba(11, 75, 45, 0.18);
+}
+
+@media (max-width: 600px) {
+  .order-picker-toggle {
+    padding: 13px;
+    gap: 10px;
+  }
+
+  .order-picker-count {
+    font-size: 10px;
+    padding: 6px 8px;
+  }
+
+  .order-picker-toggle-copy strong {
+    font-size: 13px;
+  }
+
+  .order-picker-toggle-copy small {
+    font-size: 10px;
+  }
+}
+
