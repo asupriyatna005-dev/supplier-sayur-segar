@@ -37,8 +37,7 @@ button, input { font: inherit; }
 .wa-symbol { font-size: 16px; }
 .menu-toggle { display: none; border: 0; background: transparent; padding: 8px; }
 .menu-toggle span { display: block; width: 23px; height: 2px; margin: 5px; background: var(--green-dark); }
-.hero { min-height: 560px; position: relative; overflow: hidden; background: #F4F8EF; }
-.hero-backdrop { position: absolute; inset: 0; background: radial-gradient(ellipse at 15% 40%, rgba(255,255,255,.98) 0, rgba(255,255,255,.9) 29%, rgba(255,255,255,.12) 68%), linear-gradient(90deg, #F8FBF2 0%, rgba(248,251,242,.9) 37%, rgba(248,251,242,0) 72%); z-index: 1; }
+
 .hero-inner { max-width: 1440px; min-height: 560px; margin: auto; padding: 74px clamp(22px, 7vw, 105px) 72px; display: grid; grid-template-columns: .92fr 1.08fr; align-items: center; gap: 30px; position: relative; z-index: 2; }
 .hero-copy { max-width: 570px; padding-bottom: 14px; }
 .eyebrow, .section-kicker { display: inline-flex; align-items: center; gap: 8px; color: var(--green); font-size: 10px; letter-spacing: .14em; font-weight: 800; }
@@ -1846,19 +1845,6 @@ a.button.button-secondary[href="#products"] span {
    ALGYO_ZA - HERO BACKGROUND
 ===================================== */
 
-.hero {
-  position: relative;
-  background-color: #F3FAF6;
-  background-image: url("hero-background.webp");
-  background-repeat: no-repeat;
-  background-position: center center;
-  background-size: cover;
-}
-
-/* Hilangkan lapisan background lama */
-.hero-backdrop {
-  background: transparent !important;
-}
 
 /* Pastikan konten tetap berada di atas background */
 .hero-inner,
@@ -1866,11 +1852,14 @@ a.button.button-secondary[href="#products"] span {
   position: relative;
   z-index: 2;
 }
-
-/* Penyesuaian tampilan mobile */
-@media (max-width: 768px) {
-  .hero {
-    background-position: center center;
-    background-size: cover;
-  }
+/* ALGYO_ZA - HERO BACKGROUND BARU */
+.hero {
+  min-height: 560px;
+  position: relative;
+  overflow: hidden;
+  background-color: #F3FAF6;
+  background-image: url("./hero-background.webp");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
 }
