@@ -1845,3 +1845,13 @@ a.button.button-secondary[href="#products"] span {
 .site-header {
   overflow: visible !important;
 }
+/* FONT LOGO ALGYO_ZA */
+.site-header .brand-copy strong {
+  font-family: 'Fredoka', sans-serif !important;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+}
+
+.site-header .brand-copy strong span {
+  font-family: inherit;
+}
