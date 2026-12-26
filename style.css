@@ -1842,3 +1842,6 @@ a.button.button-secondary[href="#products"] span {
   font-weight: 600;
   letter-spacing: -0.5px;
 }
+.site-header {
+  overflow: visible !important;
+}
