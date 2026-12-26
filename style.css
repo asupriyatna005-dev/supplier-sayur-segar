@@ -1790,3 +1790,7 @@ a.button.button-secondary[href="#products"] {
 a.button.button-secondary[href="#products"] span {
   color: inherit !important;
 }
+a.button.button-secondary[href="#products"],
+a.button.button-secondary[href="#products"] span {
+  color: #FFFFFF !important;
+}
