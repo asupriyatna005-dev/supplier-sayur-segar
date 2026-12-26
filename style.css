@@ -1842,3 +1842,35 @@ a.button.button-secondary[href="#products"] span {
 .site-header .brand-copy strong span {
   font-family: inherit;
 }
+/* =====================================
+   ALGYO_ZA - HERO BACKGROUND
+===================================== */
+
+.hero {
+  position: relative;
+  background-color: #F3FAF6;
+  background-image: url("hero-background.webp");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+}
+
+/* Hilangkan lapisan background lama */
+.hero-backdrop {
+  background: transparent !important;
+}
+
+/* Pastikan konten tetap berada di atas background */
+.hero-inner,
+.hero-bottom-note {
+  position: relative;
+  z-index: 2;
+}
+
+/* Penyesuaian tampilan mobile */
+@media (max-width: 768px) {
+  .hero {
+    background-position: center center;
+    background-size: cover;
+  }
+}
