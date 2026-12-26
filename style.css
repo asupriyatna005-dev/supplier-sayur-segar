@@ -1781,4 +1781,16 @@ section + section::before {
     border-radius: 9px;
   }
 }
+/* BUTTON LIHAT KATALOG - LIME */
+.hero .btn-primary {
+  background: #A6D94D !important;
+  color: #073B25 !important;
+  border-color: #A6D94D !important;
+}
 
+.hero .btn-primary:hover {
+  background: #B9E86A !important;
+  border-color: #B9E86A !important;
+  color: #073B25 !important;
+  transform: translateY(-3px);
+}
