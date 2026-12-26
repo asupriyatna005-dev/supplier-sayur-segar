@@ -1863,36 +1863,3 @@ a.button.button-secondary[href="#products"] span {
   background-position: center center;
   background-size: cover;
 }
-
-/* ALGYO_ZA - BACKGROUND KATALOG */
-.all-products-section {
-  background-color: #F3FAF6;
-  background-image: url("./hero-section_product.webp");
-  background-repeat: no-repeat;
-  background-position: center center;
-  background-size: cover;
-}
-/* ALGYO_ZA - FULL WIDTH KATALOG BACKGROUND */
-.all-products-section {
-  width: 100%;
-  max-width: none;
-  margin-inline: 0;
-  padding: 42px 24px 60px;
-  box-sizing: border-box;
-
-  background-color: #F3FAF6;
-  background-image: url("./hero-section_product.webp");
-  background-repeat: no-repeat;
-  background-position: center center;
-  background-size: cover;
-}
-
-/* Konten katalog tetap dibatasi agar rapi */
-.all-products-section > .section-heading,
-.all-products-section > .catalog-tools,
-.all-products-section > .product-grid,
-.all-products-section > .catalog-disclaimer {
-  max-width: 1240px;
-  margin-left: auto;
-  margin-right: auto;
-}
