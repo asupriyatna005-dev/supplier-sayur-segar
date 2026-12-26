@@ -1794,3 +1794,9 @@ a.button.button-secondary[href="#products"],
 a.button.button-secondary[href="#products"] span {
   color: #FFFFFF !important;
 }
+/* FONT LOGO ALGYO_ZA */
+.brand-name {
+  font-family: 'Fredoka', sans-serif !important;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+}
