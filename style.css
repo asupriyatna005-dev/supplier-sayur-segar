@@ -1863,3 +1863,13 @@ a.button.button-secondary[href="#products"] span {
   background-position: center center;
   background-size: cover;
 }
+```css
+/* ALGYO_ZA - BACKGROUND KATALOG */
+.all-products-section {
+  background-color: #F3FAF6;
+  background-image: url("./hero-section_product.webp");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+}
+```
