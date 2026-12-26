@@ -1863,10 +1863,35 @@ a.button.button-secondary[href="#products"] span {
   background-position: center center;
   background-size: cover;
 }
-/* BACKGROUND SECTION KATALOG PRODUK ALGYO_ZA */
+
+/* =========================================
+   ALGYO_ZA - FULL WIDTH PRODUCT BACKGROUND
+========================================= */
+
 #all-products {
-  background-image: url("hero-section_product.webp");
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 50px clamp(18px, 4vw, 48px) 90px;
+
+  background-color: #F8FAF3;
+  background-image: url("./hero-section_product.webp");
   background-size: cover;
   background-position: center center;
   background-repeat: no-repeat;
+}
+
+/* Konten tetap rapi dan terpusat */
+#all-products > * {
+  width: 100%;
+  max-width: 1240px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Mobile */
+@media (max-width: 760px) {
+  #all-products {
+    padding: 42px 18px 60px;
+  }
 }
