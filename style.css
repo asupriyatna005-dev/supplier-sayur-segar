@@ -1808,7 +1808,7 @@ a.button.button-secondary[href="#products"] span {
 .site-header {
   position: relative;
   isolation: isolate;
-  overflow: hidden;
+  overflow: visible;
   background-color: #FFFDF6;
   background-image:
     radial-gradient(ellipse at 8% 20%, rgba(166, 217, 77, 0.09) 0%, transparent 24%),
@@ -1832,20 +1832,7 @@ a.button.button-secondary[href="#products"] span {
   background-position: 15px 10px, 75px 35px;
 }
 
-/* Pastikan isi header berada di atas corak */
-.site-header > * {
-  position: relative;
-}
-/* Font khusus tulisan brand ALGYO_ZA */
-.site-header .brand {
-  font-family: 'Fredoka', sans-serif !important;
-  font-weight: 600;
-  letter-spacing: -0.5px;
-}
-.site-header {
-  overflow: visible !important;
-}
-/* FONT LOGO ALGYO_ZA */
+/* Font khusus tulisan ALGYO_ZA */
 .site-header .brand-copy strong {
   font-family: 'Fredoka', sans-serif !important;
   font-weight: 600;
