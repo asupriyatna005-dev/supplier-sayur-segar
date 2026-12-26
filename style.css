@@ -1836,3 +1836,9 @@ a.button.button-secondary[href="#products"] span {
 .site-header > * {
   position: relative;
 }
+/* Font khusus tulisan brand ALGYO_ZA */
+.site-header .brand {
+  font-family: 'Fredoka', sans-serif !important;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+}
